@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML ուսուցում</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial;
+            background: #0f172a;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .header {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #1e293b, #0ea5e9);
+            animation: fadeDown 1s ease;
+        }
+
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        .header h1:hover {
+            transform: scale(1.05);
+        }
+
+        .header p {
+            opacity: 0.8;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: white;
+            margin: 0 10px;
+        }
+
+        .nav a:hover {
+            color: #808080;
+            transition: 0.4s;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #38bdf8;
+            color: #000;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px) scale(1.1);
+            background: #0ea5e9;
+        }
+
+        .section {
+            padding: 70px 20px;
+            max-width: 1000px;
+            margin: auto;
+            transition: 0.3s;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+        }
+
+        .dark {
+            background: #1e293b;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+            transition: 0.3s;
+        }
+
+        h2:hover {
+            letter-spacing: 2px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        p:hover {
+            color: #cbd5f5;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #020617;
+            opacity: 0.7;
+        }
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 1s forwards;
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+            
+        @media (max-width: 768px) {
+
+            .header {
+                padding: 80px 15px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            .header p {
+                font-size: 14px;
+            }
+
+            .section {
+                padding: 40px 15px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            p {
+                font-size: 14px;
+                line-height: 1.6;
+            }
+
+            pre {
+                font-size: 13px;
+                padding: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .header h1 {
+                font-size: 22px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+
+            p {
+                font-size: 13px;
+            }
+
+            pre {
+                font-size: 12px;
+            }
+        }
+    </style>
+
+
+</head>
+<body>
+<header class="header">
+    <div class="container">
+
+        <nav class="nav">
+            <a href="#about">HTML</a>
+            <a href="#history">Պատմություն</a>
+            <a href="#structure">Կառուցվածք</a>
+            <a href="#tags">Պիտակներ</a>
+            <a href="#attributes">Ատրիբուտներ</a>
+            <a href="#lists">Ցանկեր</a>
+            <a href="#media">Նկարներ</a>
+            <a href="#forms">Forms</a>
+            <a href="#end">Եզրակացություն</a>
+        </nav>
+
+        <h1>HTML ուսուցման ամբողջական ուղեցույց</h1>
+        <p>Սովորիր HTML սկսնակ մակարդակից մինչև առաջադեմ</p>
+        <a href="learn.html" class="btn">Սկսել սովորել</a>
+
+    </div>
+</header>
+
+<section id="about" class="section fade-in">
+    <div class="container">
+        <h2>Ի՞նչ է HTML-ը</h2>
+        <p>
+        HTML-ը (HyperText Markup Language) վեբ էջերի ստեղծման հիմնական լեզուն է։ Այն օգտագործվում է 
+        վեբ էջերի կառուցվածքը ձևավորելու համար՝ օգտագործելով հատուկ պիտակներ։ Այս լեզուն 
+        հանդիսանում է ինտերնետի հիմքը և առանց դրա անհնար կլիներ ստեղծել որևէ կայք։
+        </p>
+
+        <p>
+        HTML-ը չի համարվում ծրագրավորման լեզու, այլ նշագրման լեզու։ Այն աշխատում է պիտակների միջոցով, 
+        որոնք սահմանում են, թե ինչպես պետք է բրաուզերը ցուցադրի բովանդակությունը։
+        </p>
+
+        <p>
+        Օրինակ՝ վերնագրերը, տեքստերը, նկարները, տեսանյութերը և հղումները բոլորն էլ ստեղծվում են HTML-ի միջոցով։
+        </p>
+    </div>
+</section>
+
+<section id="history" class="section dark fade-in">
+    <div class="container">
+        <h2>HTML-ի պատմությունը</h2>
+        <p>
+        HTML-ը ստեղծվել է Թիմ Բեռներս-Լիի կողմից 1990 թվականին։ Սկզբում այն նախատեսված էր գիտական 
+        տեղեկատվության փոխանակման համար, սակայն ժամանակի ընթացքում դարձավ համաշխարհային վեբի հիմքը։
+        </p>
+
+        <p>
+        Առաջին տարբերակները շատ պարզ էին, բայց հետագայում ավելացվեցին նոր հնարավորություններ, 
+        ինչպիսիք են ձևերը, մուլտիմեդիան և ինտերակտիվ տարրերը։
+        </p>
+
+        <p>
+        Այսօր օգտագործվում է HTML5-ը, որը աջակցում է վիդեո, աուդիո և գրաֆիկական տարրերին։
+        </p>
+    </div>
+</section>
+
+<section id="structure" class="section fade-in">
+    <div class="container">
+        <h2>HTML փաստաթղթի կառուցվածքը</h2>
+        <p>
+        Յուրաքանչյուր HTML փաստաթուղթ սկսվում է &lt;!DOCTYPE html&gt; հայտարարությամբ, որը 
+        տեղեկացնում է բրաուզերին, որ սա HTML5 փաստաթուղթ է։
+        </p>
+
+        <p>
+        Այնուհետև գալիս է &lt;html&gt; պիտակը, որի ներսում գտնվում են երկու հիմնական բաժիններ՝ 
+        &lt;head&gt; և &lt;body&gt;։
+        </p>
+
+        <p>
+        Head բաժինը պարունակում է տեխնիկական տվյալներ, օրինակ՝ էջի վերնագիրը, կոդավորման տվյալները 
+        և CSS ֆայլերը։
+        </p>
+
+        <p>
+        Body բաժինը պարունակում է ամբողջ տեսանելի բովանդակությունը, որը տեսնում է օգտատերը։
+        </p>
+    </div>
+</section>
+
+<section id="tags" class="section dark fade-in">
+    <div class="container">
+        <h2>Հիմնական HTML պիտակներ</h2>
+
+        <p><b>&lt;h1&gt; - &lt;h6&gt;</b> օգտագործվում են վերնագրերի համար։</p>
+        <p><b>&lt;p&gt;</b> օգտագործվում է պարբերությունների համար։</p>
+        <p><b>&lt;a&gt;</b> օգտագործվում է հղումներ ստեղծելու համար։</p>
+        <p><b>&lt;img&gt;</b> օգտագործվում է նկարներ ավելացնելու համար։</p>
+        <p><b>&lt;ul&gt; և &lt;li&gt;</b> օգտագործվում են ցուցակների համար։</p>
+
+        <p>
+        Այս պիտակների միջոցով կարելի է կառուցել ամբողջ կայքի կառուցվածքը։
+        </p>
+    </div>
+</section>
+
+<section id="attributes" class="section fade-in">
+    <div class="container">
+        <h2>HTML ատրիբուտներ</h2>
+        <p>
+        HTML պիտակները կարող են ունենալ ատրիբուտներ, որոնք ավելացնում են լրացուցիչ տեղեկատվություն։ 
+        Օրինակ՝ href ատրիբուտը օգտագործվում է հղումների համար։
+        </p>
+
+        <p>
+        Նկարների համար օգտագործվում է src ատրիբուտը, որը ցույց է տալիս նկարի հասցեն։
+        </p>
+
+        <p>
+        Ատրիբուտները շատ կարևոր են, քանի որ դրանք թույլ են տալիս կառավարել տարրերի վարքը։
+        </p>
+    </div>
+</section>
+
+<section id="lists" class="section dark fade-in">
+    <div class="container">
+        <h2>Ցանկեր HTML-ում</h2>
+        <p>
+        HTML-ում կան երկու հիմնական տեսակի ցանկեր՝ դասավորված (ordered) և չդասավորված (unordered)։
+        </p>
+
+        <p>
+        Չդասավորված ցանկերը օգտագործում են &lt;ul&gt; պիտակը, իսկ դասավորված ցանկերը՝ &lt;ol&gt;։
+        </p>
+
+        <p>
+        Յուրաքանչյուր ցանկի տարր նշվում է &lt;li&gt; պիտակով։
+        </p>
+    </div>
+</section>
+
+<section id="media" class="section fade-in">
+    <div class="container">
+        <h2>Հղումներ և պատկերներ</h2>
+        <p>
+        Հղումները ստեղծվում են &lt;a&gt; պիտակի միջոցով և թույլ են տալիս անցնել մեկ էջից մյուսը։
+        </p>
+
+        <p>
+        Նկարները ավելացվում են &lt;img&gt; պիտակի միջոցով։
+        </p>
+
+        <p>
+        Կարևոր է նշել նաև alt ատրիբուտը, որը նկարագրում է նկարը։
+        </p>
+    </div>
+</section>
+
+<section id="forms" class="section dark fade-in">
+    <div class="container">
+        <h2>Ձևեր (Forms)</h2>
+        <p>
+        HTML ձևերը օգտագործվում են օգտատիրոջ տվյալները հավաքելու համար։
+        </p>
+
+        <p>
+        Դրանք ներառում են input դաշտեր, կոճակներ և այլ տարրեր։
+        </p>
+
+        <p>
+        Ձևերը շատ կարևոր են, օրինակ՝ գրանցման կամ մուտքի էջերի համար։
+        </p>
+    </div>
+</section>
+
+<section id="end" class="section dark fade-in">
+    <div class="container">
+        <h2>Եզրակացություն</h2>
+        <p>
+        HTML-ը ամենակարևոր քայլն է վեբ ծրագրավորման մեջ։ Այն թույլ է տալիս ստեղծել կայքերի կառուցվածքը։
+        </p>
+
+        <p>
+        Եթե դու ցանկանում ես դառնալ ծրագրավորող, ապա HTML-ը պետք է սովորես առաջինը։
+        </p>
+
+        <p>
+        Շարունակելով սովորել՝ դու կկարողանաս ստեղծել պրոֆեսիոնալ կայքեր։
+        </p>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© HTML ծրագրավորման լեզվի ուսուցման կայք Գյումրու N19 հիմն դպրոցի կողմից </p>
+</footer>
+
+</body>
+</html>

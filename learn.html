@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <title>Սովորել HTML</title>
+  
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial;
+            background: #0f172a;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .header {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #1e293b, #0ea5e9);
+            animation: fadeDown 1s ease;
+        }
+
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        .header h1:hover {
+            transform: scale(1.05);
+        }
+
+        .header p {
+            opacity: 0.8;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: white;
+            margin: 0 10px;
+        }
+
+        .nav a:hover {
+            color: #808080;
+            transition: 0.4s;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #38bdf8;
+            color: #000;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px) scale(1.1);
+            background: #0ea5e9;
+        }
+
+        .section {
+            padding: 70px 20px;
+            max-width: 1000px;
+            margin: auto;
+            transition: 0.3s;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+        }
+
+        .dark {
+            background: #1e293b;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+            transition: 0.3s;
+        }
+
+        h2:hover {
+            letter-spacing: 2px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        p:hover {
+            color: #cbd5f5;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #020617;
+            opacity: 0.7;
+        }
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 1s forwards;
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+          
+        @media (max-width: 768px) {
+
+            .header {
+                padding: 80px 15px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            .header p {
+                font-size: 14px;
+            }
+
+            .section {
+                padding: 40px 15px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            p {
+                font-size: 14px;
+                line-height: 1.6;
+            }
+
+            pre {
+                font-size: 13px;
+                padding: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .header h1 {
+                font-size: 22px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+
+            p {
+                font-size: 13px;
+            }
+
+            pre {
+                font-size: 12px;
+            }
+        }
+    </style>
+
+
+</head>
+<body>
+
+<header class="header">
+    <h1>Սկսենք սովորել HTML</h1>
+    <p>Շատ պարզ և հասկանալի բացատրություն</p>
+</header>
+
+<section class="section fade-in">
+    <h2>Քայլ 1․ Ի՞նչ է HTML</h2>
+    <p>
+    HTML-ը լեզու է, որի միջոցով ստեղծվում են կայքեր։  
+    Այն ցույց է տալիս բրաուզերին՝ ինչ պետք է երևա էկրանին։
+    </p>
+</section>
+
+<section class="section dark fade-in">
+    <h2>Քայլ 2․ Առաջին HTML կոդը</h2>
+    <p>
+    Ստեղծիր ֆայլ՝ example.html և գրիր սա․
+    </p>
+
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;h1&gt;Բարև աշխարհ&lt;/h1&gt;
+&lt;p&gt;Սա իմ առաջին կայքն է&lt;/p&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <p>
+    Պահպանիր և բացիր բրաուզերով 👍
+    </p>
+</section>
+
+<section class="section fade-in">
+    <h2>Քայլ 3․ Հիմնական պիտակներ</h2>
+    <p><b>h1</b> → վերնագիր</p>
+    <p><b>p</b> → տեքստ</p>
+    <p><b>a</b> → հղում</p>
+    <p><b>img</b> → նկար</p>
+</section>
+
+<section class="section dark fade-in">
+    <h2>Քայլ 4․ Ավելացնենք հղում</h2>
+    <pre>
+&lt;a href="https://google.com"&gt;Բացել Google&lt;/a&gt;
+    </pre>
+
+    <p>
+    Սեղմելուց կբացվի Google-ը։
+    </p>
+</section>
+
+<section class="section fade-in">
+    <h2>Քայլ 5․ Ավելացնենք նկար</h2>
+    <pre>
+&lt;img src="image.jpg" alt="նկար"&gt;
+    </pre>
+
+    <p>
+    Նկարը պետք է լինի նույն պանակում։
+    </p>
+</section>
+
+<section class="section dark fade-in">
+    <h2>Քայլ 6․ Քո առաջին կայքը</h2>
+    <p>
+    Հիմա դու արդեն կարող ես սարքել պարզ կայք՝  
+    վերնագրով, տեքստով, հղումով և նկարով։
+    </p>
+
+    <p>
+    Սա արդեն իրական կայքի սկիզբ է 🚀
+    </p>
+</section>
+
+<section class="section fade-in">
+    <h2>Եզրակացություն</h2>
+    <p>
+    HTML-ը շատ հեշտ է, եթե սովորես քայլ առ քայլ։  
+    Ամենակարևորը՝ փորձիր ինքդ գրել կոդ։
+    </p>
+
+    <p>
+    Հաջորդ քայլը կլինի CSS-ը 😎
+    </p>
+</section>
+
+<footer class="footer">
+    <p>© HTML ծրագրավորման լեզվի ուսուցման կայք Գյումրու N19 հիմն դպրոցի կողմից </p>
+</footer>
+
+</body>
+</html>
